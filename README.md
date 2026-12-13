@@ -138,9 +138,11 @@ I plan to add more features to NetScope over time.
 
 ## Contributing
 
-I'm open to contributions, suggestions, and bug reports.
+NetScope is open source under the MIT License. You're free to fork the repository, modify the source code, use it in your own projects, and redistribute your changes.
 
-If you want to improve NetScope, feel free to fork the repository and submit a pull request.
+If you want to make improvements, feel free to create your own fork and continue development independently.
+
+Please retain the original copyright notice and MIT License when redistributing the project.
 
 ## License
 
