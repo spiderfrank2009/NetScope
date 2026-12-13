@@ -120,22 +120,6 @@ NetScope will automatically detect available local networks and let you select w
 | 9000 | HTTP Alternative |
 | 9100 | Printer |
 
-## Roadmap
-
-I plan to add more features to NetScope over time.
-
-- [ ] ICMP device discovery
-- [ ] ARP-based device discovery
-- [ ] MAC address detection
-- [ ] MAC vendor identification
-- [ ] Custom port ranges
-- [ ] JSON export
-- [ ] CSV export
-- [ ] Scanning progress indicator
-- [ ] Improved device identification
-- [ ] Configurable scan timeout
-- [ ] Improved terminal interface
-
 ## Contributing
 
 NetScope is open source under the MIT License. You're free to fork the repository, modify the source code, use it in your own projects, and redistribute your changes.
